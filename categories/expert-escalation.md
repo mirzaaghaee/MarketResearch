@@ -31,5 +31,12 @@ Public product descriptions establish advertised features only. No independent e
 | [Lexirs](https://lexirs.com/) | AI-assisted legal document preparation with priced levels of human review. | Can independent professionals configure and sell recurring services under their own names? |
 | [Irax](https://iraxai.com/ai/ai-secretary) | Business-specific phone and chat automation with human referral. | Who owns the client relationship and pays for specialist judgment? |
 | [Danavan](https://danavan.ai/build-ai-assistants/) | Custom assistants and white-label opportunities. | Can nontechnical specialists acquire buyers and handle individual exceptions through the platform? |
+| [Mitrana](https://mtrna.ir/) | Offers AI-assisted psychological services alongside consultations with human professionals. | Can each professional configure a dedicated agent, receive escalations and earn recurring fees? |
+
+### What the Iranian market evidence suggests
+
+Agentina is the closest marketplace match found in this review. It asks sellers for a working agent. Lexirs illustrates paid human review within one profession. Traditional alternatives such as Ponisha, Achareh and Karmento also compete for customers who prefer hiring a person directly.
+
+The open question is whether a nontechnical professional can turn their own methods into a paid service, set the limits of automation and personally handle only the cases that need their judgment. We could not verify an Iranian platform delivering that entire model at scale. This leaves both competition and demand uncertain.
 
 Test with an established consultant's existing clients before building a marketplace. Compare equal periods for total net earnings, hours worked including setup and corrections, after-hours interruptions, repeat orders and quality. Higher hourly earnings alone do not demonstrate more free time. Investigate whether clients accept scheduled reviews instead of immediate escalation.
