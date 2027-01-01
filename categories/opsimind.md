@@ -26,3 +26,11 @@ Real incidents and telemetry are difficult to access. Custom deployments, securi
 4. Consider read-only shadow operation only after useful replay results and explicit access approval.
 
 Park if no evaluator can supply representative cases or if each customer requires a bespoke investigation system. Reopen when an operations lead can provide a repeatable test and name the budget owner.
+
+## 2027-01-01 — Possible integration with ReconMind
+
+[ReconMind (IDEA-002)](payment-operations.md#reconmind) is an active research candidate. Evaluate it both independently and as a payment recovery module for OpsiMind (003). No integration decision has been made.
+
+OpsiMind would identify the incident window, affected services and supporting evidence. ReconMind would track affected transfers and unresolved customer outcomes. Show technical recovery and customer recovery separately. Service restoration alone cannot close individual cases.
+
+Use the [same incident replay](payment-operations.md#reconmind) to measure whether operational context adds enough value to justify access to both systems. Keep the standalone option if payment records suffice.
