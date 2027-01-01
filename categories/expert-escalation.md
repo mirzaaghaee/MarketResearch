@@ -20,3 +20,16 @@ Start with one narrow service, such as product catalog quality review, and one e
 ## Revisit criteria
 
 Proceed only if independent buyers return and the service covers expert time, standby capacity, model costs and rework. If most cases need full review, evaluate a managed service. If only internal staff can decide, consider internal routing instead of an external marketplace.
+
+## 2027-01-01 — Iranian alternatives and specialist earnings
+
+Public product descriptions establish advertised features only. No independent evidence of specialist take-home pay, hours saved or retention was verified.
+
+| Alternative | What it covers | Open question |
+|---|---|---|
+| [Agentina](https://agentina.ir/) and [seller terms](https://agentina.ir/sell) | Named creators can submit working agents, keep hosting and set prices. | Does a named expert personally resolve exceptions under a paid service agreement? |
+| [Lexirs](https://lexirs.com/) | AI-assisted legal document preparation with priced levels of human review. | Can independent professionals configure and sell recurring services under their own names? |
+| [Irax](https://iraxai.com/ai/ai-secretary) | Business-specific phone and chat automation with human referral. | Who owns the client relationship and pays for specialist judgment? |
+| [Danavan](https://danavan.ai/build-ai-assistants/) | Custom assistants and white-label opportunities. | Can nontechnical specialists acquire buyers and handle individual exceptions through the platform? |
+
+Test with an established consultant's existing clients before building a marketplace. Compare equal periods for total net earnings, hours worked including setup and corrections, after-hours interruptions, repeat orders and quality. Higher hourly earnings alone do not demonstrate more free time. Investigate whether clients accept scheduled reviews instead of immediate escalation.
