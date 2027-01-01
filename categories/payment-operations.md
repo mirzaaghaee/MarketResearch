@@ -11,7 +11,7 @@ After routine matching, an operator may still have to reconstruct a payment from
 | ID | Problem and first buyer | Smallest credible experiment | Constraint and assessment |
 |---|---|---|---|
 | 001 Payment Investigator | PSP support leads need an evidence-backed timeline for conflicting debit, confirmation and reversal records. | Compare assisted investigation with manual review on closed, sanitized cases. Measure time and unsupported conclusions. | Conditional on access to representative cases. |
-| 002 ReconcileAI | Finance teams investigate unmatched payments after existing rules run. | Use approved offline exports. Compare exception explanations with simple matching rules. | Keep as an add-on if human review time falls. Generic matching is crowded. |
+| 002 [ReconMind](#reconmind) (formerly ReconcileAI) | Finance teams investigate unmatched payments after existing rules run. | Use approved offline exports. Compare exception explanations with simple matching rules. | Keep as an add-on if human review time falls. Generic matching is crowded. |
 | 003 OpsiMind Payments | Operations leads need to explain a drop in successful payments. | Replay historical incidents with the final diagnosis hidden. | [Pilot access is the main obstacle](opsimind.md). |
 | 004 PayTestAI | Payment QA leads need regression coverage for retries, duplicate processing, timeouts and reversals. | Generate scenarios for a synthetic service. Compare with an existing suite using known business-rule failures. | First candidate for a low-access test. Confirm teams would pay beyond current tooling. |
 | 005 PayInsight | Merchant finance leads need to explain discrepancies between orders, gateway results and deposits. | Compare three sanitized reports. Separate pending settlements, fees, refunds and unexplained differences. | Retain if transaction volume justifies a subscription. A failed attempt is not automatically lost revenue. |
@@ -45,3 +45,18 @@ Ask a QA lead to show a recurring failure that escaped the current suite, using 
 **Research decision.** Lower the priority of standalone reconciliation automation. Investigate the intersection of 001, 002 and [003](opsimind.md). A spike in complaints may represent one shared incident or many unrelated problems. Check how teams already group cases and whether they still repeat evidence gathering or counterparty follow-up. Keep individual outcomes open until verified.
 
 **Test before building.** Reconstruct one resolved incident using aggregate counts. Separate affected transfers, complaints, distinct investigations, external contacts, active staff hours and elapsed waiting time. Compare current handling with simple grouping by time, destination and status. Test AI only for residual work such as interpreting inconsistent case notes. Measure missed cases, incorrect grouping and net staff minutes saved after review. Repeat with a second provider. If one call already handles most cases or external waiting dominates, park the standalone product. Estimate annual value from actual incident frequency and avoid extrapolating peak demand to ordinary days.
+
+## ReconMind
+
+**2027-01-01 · IDEA-002 · Active research candidate.** ReconMind carries forward ReconcileAI with a narrower focus on exceptions left after routine matching. It draws on payment investigation (001) and outcome assurance (011). The decision to build it or combine it with [OpsiMind](opsimind.md) remains open.
+
+**Core question:** When service recovers, which transfers still need attention, who owns the next step and what evidence confirms the customer outcome?
+
+| Product option | Buyer and scope | Evidence that would favor it |
+|---|---|---|
+| Standalone ReconMind | Payment operations teams use existing exception reports, transaction histories and complaints to group cases, assemble evidence and track unresolved transfers. | Two institutions can use the same workflow without observability integrations, and a buyer values the time saved after human review. |
+| ReconMind within OpsiMind | Incident teams supply affected services, time windows and suspected causes. ReconMind links candidate transactions, groups related exceptions and reports remaining customer impact after service recovery. | Incident context finds additional affected cases or reduces investigation time enough to justify integration. A buyer owns the combined outcome. |
+
+**Next test.** Replay the same authorized, sanitized incident in three passes: existing rules and operator workflow, ReconMind using payment records alone, then ReconMind with OpsiMind-style incident context. Compare missed cases, incorrect grouping, active staff minutes, external waiting time and unsupported closure recommendations. Keep outcomes unverified until evidence arrives. No automated money movement or case closure.
+
+If a simple query performs equally well, or counterparty delay accounts for nearly all the cost, park the AI product. Check annual incident frequency and per-bank integration effort before extrapolating savings.
