@@ -10,6 +10,7 @@ A record of AI startup opportunities, starting with Iran and considering interna
 
 | Review date | Category | Research assessment | What would reopen it? |
 |---|---|---|---|
+| 2027-01-01 | [AI services with specialist escalation](categories/expert-escalation.md) | Mercor, Humwork and ASAPP comparison. | Does targeted expert review save time while preserving quality and margins? |
 | 2027-01-01 | [Ecommerce and social commerce](categories/commerce.md) | SupportChi retained for comparison. Instagram alone offers weak differentiation. | Independent merchants demonstrate a costly gap and willingness to switch. |
 | 2027-01-01 | [Payment operations and testing](categories/payment-operations.md) | Routine matching reportedly works well. Test incident-driven exception spikes (001–003). | Does grouping cases reduce staff work beyond existing rules across two institutions? |
 | 2027-01-01 | [Banking experience and agent payments](categories/financial-experience.md) | Deprioritize autonomous money movement. Explore read-only outcome verification. | Reliable access to evidence and a buyer who benefits after review costs. |
