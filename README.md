@@ -7,7 +7,7 @@ A record of AI startup opportunities, starting with Iran and considering interna
 | Review date | Category | Research assessment | What would reopen it? |
 |---|---|---|---|
 | 2027-01-01 | [Ecommerce and social commerce](categories/commerce.md) | SupportChi retained for comparison. Instagram alone offers weak differentiation. | Independent merchants demonstrate a costly gap and willingness to switch. |
-| 2027-01-01 | [Payment operations and testing](categories/payment-operations.md) | Keep offline testing, merchant analytics and exception investigation under consideration. | An accessible evaluator and examples of recurring failures. |
+| 2027-01-01 | [Payment operations and testing](categories/payment-operations.md) | One practitioner flagged interbank non-receipt investigations. Demand remains unverified. | Compare staff time and case handling across two institutions. |
 | 2027-01-01 | [Banking experience and agent payments](categories/financial-experience.md) | Deprioritize autonomous money movement. Explore read-only outcome verification. | Reliable access to evidence and a buyer who benefits after review costs. |
 | 2027-01-01 | [Operational decision intelligence](categories/opsimind.md) | OpsiMind remains conditional on pilot access. | A team willing to replay historical incidents and assess results. |
 
