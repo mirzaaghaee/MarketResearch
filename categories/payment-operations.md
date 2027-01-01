@@ -27,3 +27,13 @@ After routine matching, an operator may still have to reconstruct a payment from
 A team license for testing or a merchant subscription for analytics could work if benefits exceed integration, review and support costs. Keep monetary calculations deterministic. Require source evidence for financial status and leave unresolved cases open. Start read-only, with no transfers or ledger changes.
 
 Ask a QA lead to show a recurring failure that escaped the current suite, using a synthetic reconstruction. Ask a finance operator to describe the last exception that took senior staff time. Prioritize the workflow with an accessible evaluator, repeat volume and a budget owner. Stop if rules perform equally well or review consumes the savings.
+
+## 2027-01-01 follow-up — Reported non-receipt after a successful transfer
+
+**Evidence level: one informal industry conversation.** A practitioner independently raised reconciliation as a leading operational pain. In the example, the sending side saw success, the recipient reportedly lacked the credit and resolution required direct coordination with another institution. No transaction records were reviewed. Frequency, cause distribution, buyer demand and repeatability remain unknown.
+
+**Refinement of 001 and 002.** Matching internal records may reveal no discrepancy. A customer report opens an investigation. Separate evidence gathering, counterparty response and confirmation of the final outcome. [End Close](https://www.ycombinator.com/companies/end-close) addresses reconciliation exceptions. [Swift Case Management](https://www.swift.com/products/case-management) illustrates structured interbank investigations in a different network. Neither establishes local coverage or willingness to pay.
+
+**Scalability test.** Ask two independent institutions to walk through recent cases without sharing private records. Separate active staff minutes from elapsed time waiting for another organization. Compare the evidence checklist, timeline, ownership, escalation deadlines and closure criteria. Bank-specific data mappings and contact procedures may vary. Test whether the same workflow works with configuration alone.
+
+**Smallest experiment.** Compare the current process, a structured checklist and AI-assisted case preparation on authorized, sanitized closed cases with outcomes hidden. Count active minutes, repeat contacts, missed evidence and unsupported closure recommendations. Keep outreach and closure human-controlled. If delays come mainly from unavailable counterparty evidence or bespoke negotiation, a single-bank assistant may save little. Reconsider a standalone product unless a second buyer can gain measurable value independently.
