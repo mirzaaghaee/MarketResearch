@@ -2,6 +2,10 @@
 
 A record of AI startup opportunities, starting with Iran and considering international potential. Each entry preserves what we learned, what remains uncertain and what evidence would change our view.
 
+## Active candidate — ReconMind (IDEA-002)
+
+[Compare standalone ReconMind with an OpsiMind module](categories/payment-operations.md#reconmind). Investigate exceptions left after routine reconciliation, especially customer outcomes still unresolved after an incident. The next test compares the same cases with and without [OpsiMind incident context](categories/opsimind.md). Product selection remains open.
+
 ## Category index
 
 | Review date | Category | Research assessment | What would reopen it? |
